@@ -229,6 +229,7 @@ bottom: 10px !important;}
   </div>
 </section>
  
+
 <section style="background:#f6f4ef;padding:65px 8%;">
   <div style="text-align:center;margin-bottom:30px;">
     <div style="color:#b58a43;font-weight:bold;letter-spacing:3px;">KONSULTASI PESANAN</div>
@@ -236,16 +237,31 @@ bottom: 10px !important;}
     <p>Isi formulir berikut, lalu kirim langsung melalui WhatsApp.</p>
   </div>
 
-  <form onsubmit="event.preventDefault();let nama=this.nama.value;let produk=this.produk.value;let detail=this.detail.value;let pesan='Halo ANGA ANDO DESIGN & PRINTING.%0A%0ANama: '+encodeURIComponent(nama)+'%0AProduk: '+encodeURIComponent(produk)+'%0ADetail: '+encodeURIComponent(detail);window.open('https://wa.me/6289673854083?text='+pesan,'_blank');"
-  style="max-width:600px;margin:auto;background:white;padding:25px;border-radius:14px;">
+  <form
+    onsubmit="event.preventDefault();
+    const nama = this.elements['nama'].value.trim();
+    const produk = this.elements['produk'].value;
+    const detail = this.elements['detail'].value.trim();
+
+    const pesan = 'Halo ANGA ANDO DESIGN & PRINTING.\n\nNama: ' + nama + '\nProduk: ' + produk + '\nDetail Pesanan: ' + detail;
+
+    const url = 'https://wa.me/6289673854083?text=' + encodeURIComponent(pesan);
+    window.open(url, '_blank');"
+    style="max-width:600px;margin:auto;background:white;padding:25px;border-radius:14px;">
 
     <label>Nama Anda</label>
-    <input name="nama" required placeholder="Masukkan nama Anda"
-    style="width:100%;padding:13px;margin:8px 0 18px;border:1px solid #ddd;border-radius:6px;">
+    <input
+      type="text"
+      name="nama"
+      required
+      placeholder="Masukkan nama Anda"
+      style="width:100%;padding:13px;margin:8px 0 18px;border:1px solid #ddd;border-radius:6px;">
 
     <label>Pilih Produk</label>
-    <select name="produk" required
-    style="width:100%;padding:13px;margin:8px 0 18px;border:1px solid #ddd;border-radius:6px;">
+    <select
+      name="produk"
+      required
+      style="width:100%;padding:13px;margin:8px 0 18px;border:1px solid #ddd;border-radius:6px;">
       <option value="">Pilih kebutuhan</option>
       <option>Kalender Custom</option>
       <option>Banner / Spanduk</option>
@@ -257,11 +273,16 @@ bottom: 10px !important;}
     </select>
 
     <label>Detail Pesanan</label>
-    <textarea name="detail" required rows="4" placeholder="Tuliskan ukuran, jumlah, konsep atau kebutuhan Anda..."
-    style="width:100%;padding:13px;margin:8px 0 18px;border:1px solid #ddd;border-radius:6px;"></textarea>
+    <textarea
+      name="detail"
+      required
+      rows="4"
+      placeholder="Tuliskan ukuran, jumlah, konsep atau kebutuhan Anda..."
+      style="width:100%;padding:13px;margin:8px 0 18px;border:1px solid #ddd;border-radius:6px;"></textarea>
 
-    <button type="submit"
-    style="width:100%;padding:15px;background:#16a34a;color:white;border:0;border-radius:6px;font-weight:bold;cursor:pointer;">
+    <button
+      type="submit"
+      style="width:100%;padding:15px;background:#16a34a;color:white;border:0;border-radius:6px;font-weight:bold;cursor:pointer;">
       KIRIM PERMINTAAN VIA WHATSAPP
     </button>
   </form>
