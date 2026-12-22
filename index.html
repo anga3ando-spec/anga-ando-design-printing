@@ -1,174 +1,105 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ANGA ANDO DESIGN & PRINTING</title>
-<meta name="description" content="Jasa desain dan percetakan ANGA ANDO. Kalender custom, banner, spanduk, stiker, undangan, kaos custom dan lainnya.">
+<title>ANGA ANDO DESIGN & PRINTING | Design • Printing • Custom</title>
+<meta name="description" content="Layanan desain dan percetakan: kalender custom, banner, spanduk, stiker, undangan, kaos custom dan kebutuhan promosi.">
+<meta name="theme-color" content="#10243b">
 <style>
-:root {
-  --navy:#10243b;
-  --gold:#d8ad62;
-  --cream:#f7f5f0;
-  --ink:#202b38;
-}
+:root{--navy:#10243b;--navy2:#183b59;--gold:#d8ad62;--cream:#f6f4ef;--ink:#202b38;--muted:#667382}
 *{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:#fff}
-header{background:var(--navy);color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.brand{font-size:19px;font-weight:800;letter-spacing:1px}
-.brand span{display:block;color:var(--gold);font-size:11px;letter-spacing:3px;margin-top:5px}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:13px}
-nav a:hover{color:var(--gold)}
-.hero{background:linear-gradient(120deg,#10243b,#244665);color:white;padding:85px 8%;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff25;border-radius:50%;right:-70px;top:-100px}
-.hero small{color:var(--gold);letter-spacing:4px;font-weight:bold}
-.hero h1{font-size:clamp(35px,6vw,64px);line-height:1.08;max-width:720px;margin:20px 0}
-.hero p{font-size:17px;line-height:1.8;color:#e1e8ef;max-width:570px}
-.btn{display:inline-block;background:var(--gold);color:#172638;text-decoration:none;padding:15px 24px;border-radius:5px;font-weight:bold;margin-top:15px}
-.btn:hover{background:#f0cb87}
-section{padding:65px 8%}
-.heading{text-align:center;margin-bottom:35px}
-.heading small{color:#b3863d;font-weight:bold;letter-spacing:3px}
-.heading h2{font-size:32px;margin:12px 0;color:var(--navy)}
-.heading p{color:#687482;line-height:1.7}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit}
+header{background:rgba(12,29,48,.97);color:white;padding:17px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px;position:sticky;top:0;z-index:10}
+.brand{font-weight:900;font-size:19px;letter-spacing:1.4px}.brand span{display:block;color:var(--gold);font-size:10px;letter-spacing:3px;margin-top:5px}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{text-decoration:none;font-size:13px;color:#f4f5f7}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(115deg,rgba(10,27,45,.98),rgba(28,65,94,.92)),radial-gradient(circle at 85% 20%,#d8ad6233,transparent 35%);color:white;padding:86px 8% 90px}
+.hero small,.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:3px;font-size:12px}
+.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.05;max-width:780px;margin:20px 0}
+.hero p{max-width:620px;line-height:1.8;color:#e2e8ef;font-size:17px}
+.btn{display:inline-block;background:var(--gold);color:#172638;text-decoration:none;padding:15px 23px;border-radius:5px;font-weight:bold;margin-top:14px}
+.btn:hover{filter:brightness(1.08)}
+.hero-note{margin-top:28px;color:#d5dce4;font-size:13px}
+section{padding:68px 8%}.section-head{text-align:center;margin:0 auto 36px;max-width:700px}
+.section-head h2{color:var(--navy);font-size:clamp(27px,4vw,36px);margin:10px 0}
+.section-head p{color:var(--muted);line-height:1.7}
 .services{background:var(--cream)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
-.item{background:white;padding:27px 22px;border-radius:12px;border:1px solid #eee;transition:.2s}
-.item:hover{transform:translateY(-5px);box-shadow:0 12px 28px #10243b12}
-.symbol{font-size:38px;margin-bottom:15px}
-.item h3{color:var(--navy);margin:0 0 10px}
-.item p{color:#687482;line-height:1.6;font-size:14px}
-.about{background:white}
-.aboutbox{background:var(--navy);color:white;border-radius:15px;padding:38px;line-height:1.8}
-.aboutbox h2{color:var(--gold)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px;text-align:center}
-.step{padding:20px}
-.step b{display:inline-grid;place-items:center;width:45px;height:45px;background:var(--navy);color:var(--gold);border-radius:50%;font-size:20px}
-.step h3{color:var(--navy)}
-.step p{color:#687482;font-size:14px;line-height:1.6}
-.contact{background:var(--cream);text-align:center}
-.contact h2{font-size:32px;color:var(--navy)}
-.contact p{line-height:1.8;color:#687482}
-footer{background:#0b1929;color:#dce3ea;text-align:center;padding:28px 15px;font-size:13px;line-height:1.8}
-footer strong{color:var(--gold)}
-@media(max-width:600px){
- header{padding:17px 5%}
- nav{gap:13px}
- .hero{padding:65px 6%}
- section{padding:52px 6%}
- .aboutbox{padding:25px}
-}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:18px}
+.service{background:#fff;border:1px solid #e9e7e1;border-radius:12px;padding:24px;box-shadow:0 8px 24px #10243b08}
+.service .icon{font-size:34px}.service h3{color:var(--navy);margin:12px 0 8px}.service p{font-size:14px;line-height:1.65;color:var(--muted);margin:0}
+.gallery{background:#fff}
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:0 0 27px}
+.filters a{font-size:13px;text-decoration:none;border:1px solid #d8dfe5;border-radius:30px;padding:9px 15px;color:var(--navy)}
+.filters a:hover{background:var(--navy);color:white}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.work{border:1px solid #e8e9eb;border-radius:12px;overflow:hidden;background:white;box-shadow:0 8px 24px #10243b0a}
+.work img{width:100%;height:245px;object-fit:cover;display:block;background:#eef1f4}
+.work-info{padding:15px 16px 17px}.work-info h3{font-size:16px;color:var(--navy);margin:0 0 6px}.work-info p{font-size:13px;line-height:1.5;color:var(--muted);margin:0}
+.work-info a{display:inline-block;color:#946b2e;font-weight:bold;font-size:13px;text-decoration:none;margin-top:12px}
+.about{background:var(--cream)}
+.about-box{max-width:900px;margin:auto;background:var(--navy);color:#fff;padding:38px;border-radius:16px;line-height:1.8}
+.about-box h2{color:var(--gold);margin-top:0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;text-align:center}
+.step{padding:20px}.step b{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--gold);font-size:20px}
+.step h3{color:var(--navy)}.step p{color:var(--muted);font-size:14px;line-height:1.6}
+.contact{text-align:center;background:#fff}.contact h2{font-size:clamp(28px,4vw,38px);color:var(--navy)}.contact p{color:var(--muted);line-height:1.7}
+footer{background:#0a1929;color:#dce3ea;text-align:center;padding:30px 15px;font-size:13px;line-height:1.9}footer strong{color:var(--gold)}
+@media(max-width:650px){header{padding:15px 5%;align-items:flex-start;flex-direction:column}nav{gap:13px}.hero{padding:65px 6%}section{padding:55px 6%}.work img{height:220px}.about-box{padding:25px}}
 </style>
 </head>
 <body>
-
 <header>
-  <div class="brand">ANGA ANDO
-    <span>DESIGN & PRINTING</span>
-  </div>
-  <nav>
-    <a href="#beranda">Beranda</a>
-    <a href="#layanan">Layanan</a>
-    <a href="#tentang">Tentang</a>
-    <a href="#kontak">Kontak</a>
-  </nav>
+ <div class="brand">ANGA ANDO<span>DESIGN & PRINTING</span></div>
+ <nav><a href="#beranda">Beranda</a><a href="#layanan">Layanan</a><a href="#galeri">Galeri Karya</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a></nav>
 </header>
-
 <main>
 <section class="hero" id="beranda">
-  <small>DESIGN • PRINTING • CUSTOM</small>
-  <h1>Ide Kreatifmu, Kami Wujudkan.</h1>
-  <p>
-    Solusi desain dan percetakan untuk kebutuhan pribadi,
-    keluarga, komunitas, sekolah, hingga usaha.
-    Kreatif dalam desain, berkualitas dalam hasil.
-  </p>
-  <a class="btn" href="https://wa.me/6289673854083?text=Halo%20ANGA%20ANDO%2C%20saya%20ingin%20konsultasi%20desain%20dan%20percetakan.">KONSULTASI & PESAN</a>
+ <small>DESIGN • PRINTING • CUSTOM</small>
+ <h1>Ide Kreatifmu,<br>Kami Wujudkan.</h1>
+ <p>Solusi desain dan percetakan untuk kebutuhan pribadi, keluarga, komunitas, sekolah, hingga usaha. Lihat contoh karya kami dan konsultasikan kebutuhan cetakmu.</p>
+ <a class="btn" href="https://wa.me/6289673854083?text=Halo%20ANGA%20ANDO%20DESIGN%20%26%20PRINTING%2C%20saya%20ingin%20konsultasi%20pesanan.">KONSULTASI & PESAN VIA WHATSAPP</a>
+ <div class="hero-note">Kalender Custom · Banner & Spanduk · Stiker · Undangan · Kaos Custom · Desain Grafis</div>
 </section>
-
 <section class="services" id="layanan">
-  <div class="heading">
-    <small>LAYANAN KAMI</small>
-    <h2>Satu Tempat, Banyak Solusi</h2>
-    <p>Berbagai kebutuhan desain dan percetakan dalam satu layanan.</p>
-  </div>
-  <div class="grid">
-    <article class="item">
-      <div class="symbol">📅</div>
-      <h3>Kalender Custom</h3>
-      <p>Kalender pribadi, keluarga, perusahaan, komunitas dan promosi usaha.</p>
-    </article>
-    <article class="item">
-      <div class="symbol">🖼️</div>
-      <h3>Banner & Spanduk</h3>
-      <p>Media promosi, acara, kegiatan, toko, organisasi dan berbagai kebutuhan lainnya.</p>
-    </article>
-    <article class="item">
-      <div class="symbol">🏷️</div>
-      <h3>Stiker</h3>
-      <p>Stiker produk, label kemasan, identitas usaha dan desain sesuai permintaan.</p>
-    </article>
-    <article class="item">
-      <div class="symbol">💌</div>
-      <h3>Surat Undangan</h3>
-      <p>Undangan pernikahan, khitanan, ulang tahun dan berbagai acara spesial.</p>
-    </article>
-    <article class="item">
-      <div class="symbol">👕</div>
-      <h3>Kaos Custom</h3>
-      <p>Kaos komunitas, keluarga, kegiatan, seragam acara dan desain khusus.</p>
-    </article>
-    <article class="item">
-      <div class="symbol">🎨</div>
-      <h3>Desain Grafis</h3>
-      <p>Logo, poster, brosur, kartu nama, katalog dan kebutuhan desain lainnya.</p>
-    </article>
-  </div>
+ <div class="section-head"><div class="eyebrow">LAYANAN KAMI</div><h2>Satu Tempat, Banyak Solusi</h2><p>Dari ide desain sampai kebutuhan cetak untuk acara, komunitas, keluarga, sekolah, dan bisnis.</p></div>
+ <div class="service-grid">
+  <article class="service"><div class="icon">📅</div><h3>Kalender Custom</h3><p>Kalender keluarga, personal, sekolah, komunitas, dan media promosi usaha.</p></article>
+  <article class="service"><div class="icon">🖼️</div><h3>Banner & Spanduk</h3><p>Media promosi, kegiatan, acara, toko, organisasi, dan kebutuhan publikasi.</p></article>
+  <article class="service"><div class="icon">🏷️</div><h3>Stiker & Label</h3><p>Stiker produk, label kemasan, identitas usaha, dan desain sesuai kebutuhan.</p></article>
+  <article class="service"><div class="icon">💌</div><h3>Surat Undangan</h3><p>Undangan pernikahan, khitanan, syukuran, ulang tahun, dan acara khusus.</p></article>
+  <article class="service"><div class="icon">👕</div><h3>Kaos Custom</h3><p>Kaos komunitas, keluarga, kegiatan, seragam acara, dan desain khusus.</p></article>
+  <article class="service"><div class="icon">🎨</div><h3>Desain Grafis</h3><p>Logo, poster, brosur, kartu nama, katalog, dan kebutuhan desain lainnya.</p></article>
+ </div>
 </section>
-
-<section id="tentang">
-  <div class="aboutbox">
-    <h2>Tentang ANGA ANDO</h2>
-    <p>
-      ANGA ANDO DESIGN & PRINTING hadir untuk membantu
-      mewujudkan berbagai kebutuhan desain dan percetakan.
-      Kami percaya setiap ide memiliki cerita dan setiap
-      karya memiliki nilai.
-    </p>
-    <p><strong>Kreativitas Tanpa Batas, Cetak Berkualitas.</strong></p>
-  </div>
+<section class="gallery" id="galeri">
+ <div class="section-head"><div class="eyebrow">PORTOFOLIO PILIHAN</div><h2>Beberapa Karya Kami</h2><p>Berikut contoh desain dan pekerjaan yang pernah kami buat. Setiap pesanan dapat dikonsultasikan sesuai kebutuhan.</p></div>
+ <div class="gallery-grid">
+  <article class="work"><img src="images/banner-khitanan.png" alt="Desain banner syukuran khitanan" loading="lazy"><div class="work-info"><h3>Banner Acara Khitanan</h3><p>Desain publikasi dan dekorasi acara keluarga.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20tertarik%20pesan%20banner%20acara.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/banner-sekolah.png" alt="Banner dan media promosi sekolah" loading="lazy"><div class="work-info"><h3>Media Promosi Sekolah</h3><p>Banner, spanduk, dan media informasi kegiatan sekolah.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20pesan%20banner%20sekolah.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/banner-bengkel.webp" alt="Desain banner promosi bengkel" loading="lazy"><div class="work-info"><h3>Banner Promosi Usaha</h3><p>Desain promosi untuk bengkel dan usaha lokal.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20pesan%20banner%20promosi.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/banner-kuliner.webp" alt="Desain banner promosi kuliner" loading="lazy"><div class="work-info"><h3>Banner Kuliner</h3><p>Desain menu dan promosi untuk usaha makanan.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20pesan%20banner%20kuliner.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/kalender-2027.webp" alt="Contoh kalender custom 2027" loading="lazy"><div class="work-info"><h3>Kalender Custom 2027</h3><p>Kalender tematik dengan desain penuh warna.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20tertarik%20kalender%20custom%202027.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/kalender-keluarga.webp" alt="Contoh kalender keluarga custom" loading="lazy"><div class="work-info"><h3>Kalender Keluarga</h3><p>Kalender dengan ruang foto dan desain personal.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20buat%20kalender%20keluarga.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/kaos-hut-ri.webp" alt="Desain kaos custom peringatan HUT RI" loading="lazy"><div class="work-info"><h3>Kaos Custom HUT RI</h3><p>Desain kaos untuk perayaan dan kegiatan khusus.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20pesan%20kaos%20custom.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/kaos-komunitas.webp" alt="Desain kaos komunitas custom" loading="lazy"><div class="work-info"><h3>Kaos Komunitas</h3><p>Identitas visual untuk kelompok dan komunitas.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20buat%20kaos%20komunitas.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/kaos-perusahaan.webp" alt="Desain kaos perusahaan custom" loading="lazy"><div class="work-info"><h3>Kaos Identitas Usaha</h3><p>Kaos dengan identitas dan desain khusus usaha.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20buat%20kaos%20perusahaan.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/stiker-1.webp" alt="Contoh desain stiker" loading="lazy"><div class="work-info"><h3>Stiker Custom</h3><p>Desain stiker untuk identitas dan kebutuhan promosi.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20pesan%20stiker.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/stiker-2.webp" alt="Contoh desain stiker lainnya" loading="lazy"><div class="work-info"><h3>Stiker dan Label</h3><p>Contoh desain visual untuk berbagai kebutuhan.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20pesan%20stiker%20label.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/undangan-khitanan-1.webp" alt="Contoh undangan khitanan" loading="lazy"><div class="work-info"><h3>Undangan Khitanan</h3><p>Desain undangan acara keluarga dengan tata letak personal.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20pesan%20undangan%20khitanan.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/undangan-khitanan-2.webp" alt="Contoh undangan khitanan lainnya" loading="lazy"><div class="work-info"><h3>Undangan Khitanan Custom</h3><p>Desain undangan sesuai tema dan informasi acara.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20buat%20undangan%20khitanan.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/undangan-pernikahan-1.webp" alt="Contoh undangan pernikahan" loading="lazy"><div class="work-info"><h3>Undangan Pernikahan</h3><p>Desain undangan untuk momen istimewa keluarga.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20pesan%20undangan%20pernikahan.">Tanyakan layanan ini →</a></div></article>
+  <article class="work"><img src="images/undangan-pernikahan-2.webp" alt="Contoh undangan pernikahan lainnya" loading="lazy"><div class="work-info"><h3>Undangan Pernikahan Custom</h3><p>Contoh tata letak dan desain undangan dua sisi.</p><a href="https://wa.me/6289673854083?text=Halo%2C%20saya%20ingin%20buat%20undangan%20pernikahan.">Tanyakan layanan ini →</a></div></article>
+ </div>
 </section>
-
-<section>
-  <div class="heading">
-    <small>CARA PEMESANAN</small>
-    <h2>Mudah dan Praktis</h2>
-    <p>Mulai dari konsultasi hingga pesanan siap diproses.</p>
-  </div>
-  <div class="steps">
-    <div class="step"><b>1</b><h3>Hubungi Kami</h3><p>Ceritakan kebutuhan dan produk yang diinginkan.</p></div>
-    <div class="step"><b>2</b><h3>Konsultasi Desain</h3><p>Diskusikan ukuran, konsep, bahan dan desain.</p></div>
-    <div class="step"><b>3</b><h3>Proses Pesanan</h3><p>Pesanan diproses sesuai kesepakatan.</p></div>
-    <div class="step"><b>4</b><h3>Hasil Terbaik</h3><p>Nikmati hasil desain dan percetakan pesananmu.</p></div>
-  </div>
-</section>
-
-<section class="contact" id="kontak">
-  <small>HUBUNGI KAMI</small>
-  <h2>Punya Ide? Mari Wujudkan!</h2>
-  <p>Konsultasikan kebutuhan desain dan percetakanmu melalui WhatsApp.</p>
-  <a class="btn" href="https://wa.me/6289673854083?text=Halo%20ANGA%20ANDO%20DESIGN%20%26%20PRINTING%2C%20saya%20ingin%20bertanya%20tentang%20layanan.">PESAN MELALUI WHATSAPP</a>
-</section>
+<section class="about" id="tentang"><div class="about-box"><h2>Tentang ANGA ANDO</h2><p>ANGA ANDO DESIGN & PRINTING hadir untuk membantu mewujudkan berbagai kebutuhan desain dan percetakan. Kami percaya setiap ide memiliki cerita dan setiap karya memiliki nilai.</p><strong style="color:#d8ad62">Kreativitas Tanpa Batas, Cetak Berkualitas.</strong></div></section>
+<section><div class="section-head"><div class="eyebrow">CARA PEMESANAN</div><h2>Mudah dan Praktis</h2><p>Mulai dari konsultasi hingga pesanan siap diproses.</p></div><div class="steps">
+ <div class="step"><b>1</b><h3>Hubungi Kami</h3><p>Ceritakan produk dan kebutuhan yang diinginkan.</p></div>
+ <div class="step"><b>2</b><h3>Konsultasi</h3><p>Diskusikan ukuran, konsep, bahan, dan desain.</p></div>
+ <div class="step"><b>3</b><h3>Konfirmasi</h3><p>Setujui desain, spesifikasi, harga, dan waktu pengerjaan.</p></div>
+ <div class="step"><b>4</b><h3>Proses Pesanan</h3><p>Pesanan dikerjakan sesuai kesepakatan.</p></div>
+</div></section>
+<section class="contact" id="kontak"><div class="eyebrow">HUBUNGI KAMI</div><h2>Punya Ide? Mari Wujudkan!</h2><p>Konsultasikan kebutuhan desain dan percetakanmu melalui WhatsApp.</p><a class="btn" href="https://wa.me/6289673854083?text=Halo%20ANGA%20ANDO%20DESIGN%20%26%20PRINTING%2C%20saya%20ingin%20bertanya%20tentang%20layanan.">PESAN MELALUI WHATSAPP</a></section>
 </main>
-
-<footer>
-  <strong>ANGA ANDO DESIGN & PRINTING</strong><br>
-  DESIGN • PRINTING • CUSTOM<br>
-  Kreativitas Tanpa Batas, Cetak Berkualitas.<br>
-  © 2026 ANGA ANDO. Hak cipta dilindungi.
-</footer>
-
-</body>
-</html>
+<footer><strong>ANGA ANDO DESIGN & PRINTING</strong><br>DESIGN • PRINTING • CUSTOM<br>Kreativitas Tanpa Batas, Cetak Berkualitas.<br>© 2026 ANGA ANDO. Hak cipta dilindungi.</footer>
+</body></html>
